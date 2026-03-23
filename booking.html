@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Service - Rynel Creative Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <img src="logo.png" class="logo">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+    </ul>
+</nav>
+
+<section class="booking-page">
+
+    <!-- VIDEO BACKGROUND -->
+    <video autoplay muted loop class="bg-video">
+        <source src="bg.mp4" type="video/mp4">
+    </video>
+
+    <h1>Book Your Service</h1>
+    <h2 id="selected-service"></h2>
+
+    <form action="https://formsubmit.co/rynelcreativestudio@gmail.com" method="POST" class="contact-form">
+
+        <input type="text" name="name" placeholder="Your Name" required>
+
+        <input type="email" name="email" placeholder="Your Email" required>
+
+        <input type="text" name="phone" placeholder="Phone Number (optional)">
+
+        <!-- SERVICE AUTO -->
+        <input type="hidden" name="service" id="service-input">
+
+        <textarea name="project" placeholder="Tell us about your project..." required></textarea>
+
+        <input type="date" name="schedule" required>
+
+        <textarea name="notes" placeholder="Additional notes (optional)"></textarea>
+
+        <button type="submit">Request Quote</button>
+
+    </form>
+
+    <p class="booking-note">
+        We’ll review your request and get back to you with a quote.
+    </p>
+
+</section>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const service = params.get('service');
+
+document.getElementById("selected-service").innerText = "Service: " + service;
+document.getElementById("service-input").value = service;
+</script>
+
+</body>
+</html>

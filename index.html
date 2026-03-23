@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rynel Creative Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="home-nav">
+    <img src="logo.png" alt="Rynel Logo" class="logo large-logo">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <video autoplay muted loop class="bg-video">
+        <source src="bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+        <h1>Rynel Creative Studio</h1>
+        <p>We create experiences.</p>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio">
+    <h2>Our Work</h2>
+
+    <div class="gallery">
+        <img src="work1.jpg">
+        <img src="work2.jpg">
+        <img src="work3.jpg">
+        <img src="work4.jpg">
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <h2>Client Experiences</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-box">
+            <div class="stars">★★★★★</div>
+            <p>Loved the music production quality. Industry-level mix and master.</p>
+            <h4>- Music Artist</h4>
+        </div>
+
+        <div class="testimonial-box">
+            <div class="stars">★★★★☆</div>
+            <p>Videography work was cinematic and very professional.</p>
+            <h4>- Event Client</h4>
+        </div>
+
+        <div class="testimonial-box">
+            <div class="stars">★★★★½</div>
+            <p>Video editing was sharp and engaging. Premium output.</p>
+            <h4>- Content Creator</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+    <h2>Get In Touch</h2>
+    <p>What service are you looking for?</p>
+
+    <form action="https://formsubmit.co/rynelcreativestudio@gmail.com" method="POST" class="contact-form">
+
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+
+        <select name="service" required>
+            <option value="">Select Service</option>
+            <option>Music Production</option>
+            <option>Mixing & Mastering</option>
+            <option>Photography</option>
+            <option>Videography</option>
+            <option>Video Editing</option>
+            <option>Social Media Management</option>
+        </select>
+
+        <textarea name="message" placeholder="Tell us about your project..." rows="4"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+</body>
+</html>
